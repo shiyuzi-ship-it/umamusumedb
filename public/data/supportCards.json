@@ -5656,8 +5656,16 @@
         "title": "트레센 학원",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "櫻花千歲王",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "樱花千岁王",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10137.webp"
   },
@@ -5690,8 +5698,16 @@
         "title": "ゆこま旅館女将",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "保科健子",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "保科健子",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10138.webp"
   },
@@ -5766,8 +5782,16 @@
         "title": "トレセン学園",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "青春永駐",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "青春永驻",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10140.webp"
   },
@@ -5800,8 +5824,16 @@
         "title": "『DREAMS』責任者",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "娛樂場",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "娱乐场",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10141.webp"
   },
@@ -5834,8 +5866,16 @@
         "title": "トレセン学園",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "紅色夢想",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "红色梦想",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10142.webp"
   },
@@ -5868,8 +5908,16 @@
         "title": "トレセン学園",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "比薩勝駒",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "比萨胜驹",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10143.webp"
   },
@@ -5902,8 +5950,16 @@
         "title": "トレセン学園",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "洛林軍歌",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "洛林军歌",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10144.webp"
   },
@@ -5936,8 +5992,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "神業",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "神业",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10145.webp"
   },
@@ -5965,9 +6029,21 @@
     "obtained": "gacha",
     "gt_url_name": "10146-efforia",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "에프포리아",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "樂透心",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "乐透心",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10146.webp"
   },
@@ -6000,8 +6076,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "統治地位",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "统治地位",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10147.webp"
   },
@@ -6029,9 +6113,21 @@
     "obtained": "gacha",
     "gt_url_name": "10148-samson-big",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "삼손 빅",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "參孫大",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "参孙大",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10148.webp"
   },
@@ -6059,9 +6155,21 @@
     "obtained": "gacha",
     "gt_url_name": "10149-azuma",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "아즈마",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "吾妻",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "吾妻",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/10149.webp"
   },
@@ -9874,8 +9982,16 @@
         "title": "静寂を煎じ",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "櫻花千歲王",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "樱花千岁王",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/20091.webp"
   },
@@ -10034,8 +10150,16 @@
         "title": "Fervent Yearning",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "紅色夢想",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "红色梦想",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/20095.webp"
   },
@@ -21702,8 +21826,16 @@
         "title": "ゆるり、ゆこま旅館",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "保科健子",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "保科健子",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30276.webp"
   },
@@ -22240,8 +22372,16 @@
         "title": "Innovator",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "青春永駐",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "青春永驻",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30289.webp"
   },
@@ -22274,8 +22414,16 @@
         "title": "American Dream",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "娛樂場",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "娱乐场",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30290.webp"
   },
@@ -22308,8 +22456,16 @@
         "title": "Let's Go Together!",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "比薩勝駒",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "比萨胜驹",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30291.webp"
   },
@@ -22342,8 +22498,16 @@
         "title": "響け、二人の凱歌",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "洛林軍歌",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "洛林军歌",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30292.webp"
   },
@@ -22964,8 +23128,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "神業",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "神业",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30307.webp"
   },
@@ -23082,8 +23254,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "紅色夢想",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "红色梦想",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30310.webp"
   },
@@ -23111,9 +23291,21 @@
     "obtained": "gacha",
     "gt_url_name": "30311-efforia",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "에프포리아",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "樂透心",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "乐透心",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30311.webp"
   },
@@ -23188,8 +23380,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "統治地位",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "统治地位",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30313.webp"
   },
@@ -23301,9 +23501,21 @@
     "obtained": "story_event",
     "gt_url_name": "30316-samson-big",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "삼손 빅",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "參孫大",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "参孙大",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30316.webp"
   },
@@ -23583,9 +23795,21 @@
     "obtained": "gacha",
     "gt_url_name": "30323-azuma",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "아즈마",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "吾妻",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "吾妻",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/cards/30323.webp"
   },

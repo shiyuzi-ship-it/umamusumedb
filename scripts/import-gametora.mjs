@@ -344,19 +344,26 @@ async function main() {
 
   // ---------- scenarios + release timeline ----------
   const iso = (t) => (t ? new Date(t * 1000).toISOString().slice(0, 10) : null);
-  const scenOut = scenarios.map((s) => ({
-    id: s.id,
-    name_en: s.name_en,
-    name_en_full: s.name_en_full ?? null,
-    name_jp: s.name_ja,
-    // official Korean / Taiwan-server names; zh (Simplified) = OpenCC conversion of the Taiwan name; missing -> Japanese name
-    name_ko: s.name_ko ?? null,
-    name_zh_tw: s.name_zh_tw ?? null,
-    name_zh: s.name_zh_tw ? toCn(s.name_zh_tw) : null,
-    start_jp: iso(s.start_ja),
-    start_global: iso(s.start_en),
-    linked_characters: (s.scenario_linked_characters ?? []).map((c) => c.name_en),
-  }));
+  // GameTora now splits short labels (name_ja / name_ko / name_zh_tw) from official full titles
+  // (*_full). Prefer the full official title so scenario names stay complete; fall back to the short label.
+  const scenOut = scenarios.map((s) => {
+    const name_jp = s.name_ja_full ?? s.name_ja;
+    const name_ko = s.name_ko_full ?? s.name_ko ?? null;
+    const name_zh_tw = s.name_zh_tw_full ?? s.name_zh_tw ?? null;
+    return {
+      id: s.id,
+      name_en: s.name_en,
+      name_en_full: s.name_en_full ?? null,
+      name_jp,
+      // official Korean / Taiwan-server names; zh (Simplified) = OpenCC conversion of the Taiwan name; missing -> Japanese name
+      name_ko,
+      name_zh_tw,
+      name_zh: name_zh_tw ? toCn(name_zh_tw) : null,
+      start_jp: iso(s.start_ja),
+      start_global: iso(s.start_en),
+      linked_characters: (s.scenario_linked_characters ?? []).map((c) => c.name_en),
+    };
+  });
   const releases = [];
   for (const c of charOut) {
     if (c.release_date_jp) releases.push({ date: c.release_date_jp, server: 'jp', kind: 'character', id: c.id, name_en: c.name_en, name_jp: c.name_jp, rarity: c.rarity });

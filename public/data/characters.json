@@ -12314,8 +12314,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "紅色夢想",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "红色梦想",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/113601.webp"
   },
@@ -12352,8 +12360,16 @@
         "title": "Miracle Author",
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "神業",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "神业",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/113701.webp"
   },
@@ -12390,8 +12406,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "神威啟示",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "神威启示",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/114101.webp"
   },
@@ -12428,8 +12452,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "比薩勝駒",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "比萨胜驹",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/114301.webp"
   },
@@ -12466,8 +12498,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "玫瑰帝國",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "玫瑰帝国",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/114401.webp"
   },
@@ -12504,8 +12544,16 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": null,
-      "zh": null
+      "zh_tw": {
+        "name": "統治地位",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "统治地位",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/114501.webp"
   },
@@ -12537,9 +12585,21 @@
     "obtained": "gacha",
     "gt_url_name": "114901-phalaenopsis",
     "i18n": {
-      "ko": null,
-      "zh_tw": null,
-      "zh": null
+      "ko": {
+        "name": "팔레놉시스",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "蝴蝶蘭",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "蝴蝶兰",
+        "title": null,
+        "desc": null
+      }
     },
     "image_url": "/img/characters/114901.webp"
   }
