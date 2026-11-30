@@ -17,6 +17,12 @@ import { createSkillIndex, findSkillIdByName } from '@/lib/skill-lookup';
 import { Star, Zap, Heart, Brain, Shield, TrendingUp, Trophy, Award } from 'lucide-react';
 import { HOLO_POOL_SLUGS, holoRitualHref } from '@/lib/holo';
 import { holoStrings } from '@/lib/holo-strings';
+import {
+  growthFocusText,
+  aptitudeListText,
+  topDistances,
+  topStrategies,
+} from '@/lib/training-tips';
 
 export function getStaticPaths() {
   return characters.map((character) => ({
@@ -54,70 +60,11 @@ function getAptitudeColor(value: string) {
   }
 }
 
-function getBestStat(attributes: any) {
-  if (!attributes) return 'スピード';
-  const stats = ['speed', 'stamina', 'power', 'guts', 'wisdom'];
-  const statNames: Record<string, string> = {
-    speed: 'スピード',
-    stamina: 'スタミナ',
-    power: 'パワー',
-    guts: '根性',
-    wisdom: '賢さ'
-  };
-  let best = 'speed';
-  let max = 0;
-  for (const stat of stats) {
-    if (attributes[stat] > max) {
-      max = attributes[stat];
-      best = stat;
-    }
-  }
-  return statNames[best];
-}
+const tipLocale = 'ja' as const;
+const growthFocus = growthFocusText(character.growth_rates, tipLocale);
+const distanceTip = aptitudeListText(topDistances(character.aptitudes, tipLocale), 'マイル', tipLocale);
+const strategyTip = aptitudeListText(topStrategies(character.aptitudes, tipLocale), '差し', tipLocale);
 
-function getBestDistance(aptitudes: any) {
-  if (!aptitudes) return 'マイル';
-  const distances = ['sprint', 'mile', 'medium', 'long'];
-  const distNames: Record<string, string> = {
-    sprint: '短距離',
-    mile: 'マイル',
-    medium: '中距離',
-    long: '長距離'
-  };
-  const values: Record<string, number> = { 'S': 7, 'A': 6, 'B': 5, 'C': 4, 'D': 3, 'E': 2, 'F': 1, 'G': 0 };
-  let best = 'mile';
-  let maxScore = 0;
-  for (const dist of distances) {
-    const score = values[aptitudes[dist]] || 0;
-    if (score > maxScore) {
-      maxScore = score;
-      best = dist;
-    }
-  }
-  return distNames[best];
-}
-
-function getBestStrategy(aptitudes: any) {
-  if (!aptitudes) return '差し';
-  const strategies = ['escape', 'lead', 'between', 'chase'];
-  const stratNames: Record<string, string> = {
-    escape: '逃げ',
-    lead: '先行',
-    between: '差し',
-    chase: '追込'
-  };
-  const values: Record<string, number> = { 'S': 7, 'A': 6, 'B': 5, 'C': 4, 'D': 3, 'E': 2, 'F': 1, 'G': 0 };
-  let best = 'between';
-  let maxScore = 0;
-  for (const strat of strategies) {
-    const score = values[aptitudes[strat]] || 0;
-    if (score > maxScore) {
-      maxScore = score;
-      best = strat;
-    }
-  }
-  return stratNames[best];
-}
 const __loc = 'ja' as const;
 const __relCards = __cardsOf(character.char_id).map((c: any) => ({ href: __lp(`/cards/${c.id}/`, __loc), name: __kn(c, __loc), image: c.image_url, sub: c.rarity + (c.server === 'jp' ? ' · ' + __t(__loc, 'jpOnly') : '') }));
 const __relOutfits = __outfits(character).map((o: any) => ({ href: __lp(`/characters/${o.id}/`, __loc), name: __cn(o, __loc), image: o.image_url, sub: o.server === 'jp' ? __t(__loc, 'jpOnly') : '' }));
@@ -445,11 +392,11 @@ const __relOutfits = __outfits(character).map((o: any) => ({ href: __lp(`/charac
           </h2>
           
           <div class="prose prose-sm max-w-none text-gray-600">
-            <p>{character.name_jp || character.name_en}の適性に基づいた推奨育成戦略:</p>
+            <p>{character.name_jp || character.name_en}の公開成長率と適性に基づいた推奨育成:</p>
             <ul>
-              <li>最適な育成方針: <strong>{getBestStat(character.attributes)}</strong>特化</li>
-              <li>推奨距離: <strong>{getBestDistance(character.aptitudes)}</strong></li>
-              <li>推奨戦略: <strong>{getBestStrategy(character.aptitudes)}</strong></li>
+              <li>最適な育成方針: <strong>{growthFocus}</strong></li>
+              <li>推奨距離: <strong>{distanceTip}</strong></li>
+              <li>推奨戦略: <strong>{strategyTip}</strong></li>
               <li>長所を活かすサポートカードと組み合わせる</li>
             </ul>
           </div>
