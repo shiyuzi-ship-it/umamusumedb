@@ -1,7 +1,203 @@
 {
-  "generatedAt": "2026-11-30T02:06:34.824Z",
+  "generatedAt": "2026-12-07T02:05:59.333Z",
   "source": "GameTora data files (gametora.com)",
   "releases": [
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "character",
+      "id": "mr_c_b_clear_bliss",
+      "name_en": "Mr. C.B. (Clear Bliss)",
+      "name_jp": "ミスターシービー（Clear Bliss）",
+      "rarity": 3
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "character",
+      "id": "twin_turbo_turbo_engine_full_throttle",
+      "name_en": "Twin Turbo (Turbo Engine! Full Throttle!)",
+      "name_jp": "ツインターボ（爆走！ターボエンジン）",
+      "rarity": 1
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "mejiro_ramonu_tracen_academy_r",
+      "name_en": "Mejiro Ramonu [Tracen Academy]",
+      "name_jp": "メジロラモーヌ[トレセン学園]",
+      "rarity": "R",
+      "type": "wisdom"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "jungle_pocket_tracen_academy_r",
+      "name_en": "Jungle Pocket [Tracen Academy]",
+      "name_jp": "ジャングルポケット[トレセン学園]",
+      "rarity": "R",
+      "type": "speed"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "katsuragi_ace_tracen_academy_r",
+      "name_en": "Katsuragi Ace [Tracen Academy]",
+      "name_jp": "カツラギエース[トレセン学園]",
+      "rarity": "R",
+      "type": "speed"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "jungle_pocket_dead_end_blocking_the_path_sr",
+      "name_en": "Jungle Pocket [Dead End: Blocking the Path]",
+      "name_jp": "ジャングルポケット[デッド・エンド【通せん坊】]",
+      "rarity": "SR",
+      "type": "speed"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "mejiro_dober_gentle_and_sleek_sr",
+      "name_en": "Mejiro Dober [Gentle and Sleek]",
+      "name_jp": "メジロドーベル[ふわり、さらり]",
+      "rarity": "SR",
+      "type": "guts"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "symboli_rudolf_your_laugh_after_school_sr",
+      "name_en": "Symboli Rudolf [Your Laugh After School]",
+      "name_jp": "シンボリルドルフ[放課後、君が笑った]",
+      "rarity": "SR",
+      "type": "stamina"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "agnes_tachyon_ah_wonderful_saccharinity_sr",
+      "name_en": "Agnes Tachyon [Ah, Wonderful Saccharinity]",
+      "name_jp": "アグネスタキオン[嗚呼素晴らしき甘味哉]",
+      "rarity": "SR",
+      "type": "power"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "hishi_akebono_try_a_sweet_swim_ring_sr",
+      "name_en": "Hishi Akebono [Try a Sweet Swim Ring]",
+      "name_jp": "ヒシアケボノ[甘～い浮き輪を召し上がれ]",
+      "rarity": "SR",
+      "type": "power"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "mejiro_ramonu_radiant_ssr",
+      "name_en": "Mejiro Ramonu [Radiant]",
+      "name_jp": "メジロラモーヌ[燦爛]",
+      "rarity": "SSR",
+      "type": "wisdom"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "katsuragi_ace_hold_aloft_the_blazing_torch_ssr",
+      "name_en": "Katsuragi Ace [Hold Aloft the Blazing Torch]",
+      "name_jp": "カツラギエース[掲げよ、燃え盛る灯を]",
+      "rarity": "SSR",
+      "type": "speed"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "symboli_kris_s_unyielding_resolve_ssr",
+      "name_en": "Symboli Kris S [Unyielding Resolve]",
+      "name_jp": "シンボリクリスエス[Unyielding resolve]",
+      "rarity": "SSR",
+      "type": "guts"
+    },
+    {
+      "date": "2026-12-01",
+      "server": "global",
+      "kind": "support",
+      "id": "ancestors_and_guides_chasing_eternal_glory_ssr",
+      "name_en": "Ancestors & Guides [Chasing Eternal Glory]",
+      "name_jp": "祖にして導く者[永劫続く栄光へ]",
+      "rarity": "SSR",
+      "type": "group"
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "character",
+      "id": "air_messiah_111102",
+      "name_en": "Air Messiah (ソアー・ウィズ・ドリームズ)",
+      "name_jp": "エアメサイア（ソアー・ウィズ・ドリームズ）",
+      "rarity": 3
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "character",
+      "id": "durandal_112102",
+      "name_en": "Durandal (Décoration sacrée)",
+      "name_jp": "デュランダル（Décoration sacrée）",
+      "rarity": 3
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "support",
+      "id": "believe_10150_r",
+      "name_en": "Believe [トレセン学園]",
+      "name_jp": "ビリーヴ[トレセン学園]",
+      "rarity": "R",
+      "type": "speed"
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "support",
+      "id": "dantsu_flame_30325_ssr",
+      "name_en": "Dantsu Flame [繋がる笑顔、ノエルの記憶]",
+      "name_jp": "ダンツフレーム[繋がる笑顔、ノエルの記憶]",
+      "rarity": "SSR",
+      "type": "guts"
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "support",
+      "id": "air_shakur_30326_ssr",
+      "name_en": "Air Shakur [silent_night.log]",
+      "name_jp": "エアシャカール[silent_night.log]",
+      "rarity": "SSR",
+      "type": "speed"
+    },
+    {
+      "date": "2026-11-30",
+      "server": "jp",
+      "kind": "support",
+      "id": "believe_30327_ssr",
+      "name_en": "Believe [あたたかな影を並べて]",
+      "name_jp": "ビリーヴ[あたたかな影を並べて]",
+      "rarity": "SSR",
+      "type": "speed"
+    },
     {
       "date": "2026-11-21",
       "server": "global",

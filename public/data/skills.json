@@ -1498,7 +1498,7 @@
     "name_en": "G00 1st. F∞;",
     "name_jp": "G00 1st.F∞;",
     "description_en": "If the user didn't have a late start, increase velocity when toward the front on the final straight. If the user had kept position toward the front, greatly increase velocity instead.",
-    "description_jp": "出遅れていない場合最終直線で3番手以内だと速度が上がる先団をキープしていた場合はすごく上がる",
+    "description_jp": "最終直線で3番手以内だと速度が上がる前方をキープしていた場合はすごく上がる",
     "effect": "If the user didn't have a late start, increase velocity when toward the front on the final straight. If the user had kept position toward the front, greatly increase velocity instead.",
     "trigger_condition": "",
     "duration": "5.0s (base, scales with course length)",
@@ -27327,7 +27327,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20013.webp",
     "i18n": {
       "ko": {
@@ -27371,7 +27371,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20013.webp",
     "i18n": {
       "ko": {
@@ -27415,7 +27415,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20013.webp",
     "i18n": {
       "ko": {
@@ -27457,7 +27457,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20012.webp",
     "i18n": {
       "ko": {
@@ -27499,7 +27499,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20011.webp",
     "i18n": {
       "ko": {
@@ -27543,7 +27543,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20012.webp",
     "i18n": {
       "ko": {
@@ -27587,7 +27587,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20011.webp",
     "i18n": {
       "ko": {
@@ -27631,7 +27631,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20192.webp",
     "i18n": {
       "ko": {
@@ -27675,7 +27675,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20191.webp",
     "i18n": {
       "ko": {
@@ -27719,7 +27719,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20202.webp",
     "i18n": {
       "ko": {
@@ -27763,7 +27763,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20201.webp",
     "i18n": {
       "ko": {
@@ -27807,7 +27807,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20192.webp",
     "i18n": {
       "ko": {
@@ -27851,7 +27851,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20191.webp",
     "i18n": {
       "ko": {
@@ -27895,7 +27895,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -27939,7 +27939,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -27983,7 +27983,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28027,7 +28027,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28071,7 +28071,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28113,7 +28113,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/2010016.webp",
     "i18n": {
       "ko": {
@@ -28155,7 +28155,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20066.webp",
     "i18n": {
       "ko": {
@@ -28197,7 +28197,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -28239,7 +28239,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -28283,7 +28283,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -28327,7 +28327,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28369,7 +28369,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28413,7 +28413,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28455,7 +28455,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28497,7 +28497,7 @@
     "style": "escape",
     "location": "slope",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28541,7 +28541,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28583,7 +28583,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28627,7 +28627,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28671,7 +28671,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -28713,7 +28713,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28757,7 +28757,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28799,7 +28799,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -28843,7 +28843,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -28885,7 +28885,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -28927,7 +28927,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20096.webp",
     "i18n": {
       "ko": {
@@ -28969,7 +28969,7 @@
     "style": "chase",
     "location": "slope",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29011,7 +29011,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29055,7 +29055,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29099,7 +29099,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29143,7 +29143,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -29185,7 +29185,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "positioning",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -29227,7 +29227,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29271,7 +29271,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29315,7 +29315,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29357,7 +29357,7 @@
     "style": "escape",
     "location": "slope",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29399,7 +29399,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29443,7 +29443,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29487,7 +29487,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29531,7 +29531,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29575,7 +29575,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -29619,7 +29619,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29663,7 +29663,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -29707,7 +29707,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29751,7 +29751,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29793,7 +29793,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29837,7 +29837,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29881,7 +29881,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -29925,7 +29925,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -29969,7 +29969,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -30011,7 +30011,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30055,7 +30055,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30099,7 +30099,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -30143,7 +30143,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20096.webp",
     "i18n": {
       "ko": {
@@ -30187,7 +30187,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -30231,7 +30231,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -30273,7 +30273,7 @@
     "style": "between",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30315,7 +30315,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30359,7 +30359,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30403,7 +30403,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -30447,7 +30447,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30489,7 +30489,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30533,7 +30533,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30575,7 +30575,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30619,7 +30619,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -30663,7 +30663,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30705,7 +30705,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30749,7 +30749,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -30791,7 +30791,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -30835,7 +30835,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30879,7 +30879,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -30921,7 +30921,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -30963,7 +30963,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -31005,7 +31005,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31049,7 +31049,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -31093,7 +31093,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31137,7 +31137,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31181,7 +31181,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31225,7 +31225,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31269,7 +31269,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31314,7 +31314,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31358,7 +31358,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31400,7 +31400,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31444,7 +31444,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31488,7 +31488,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31530,7 +31530,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31572,7 +31572,7 @@
     "style": "lead",
     "location": "slope",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -31616,7 +31616,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31660,7 +31660,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -31704,7 +31704,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -31748,7 +31748,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -31790,7 +31790,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -31834,7 +31834,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -31878,7 +31878,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -31920,7 +31920,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "positioning",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -31964,7 +31964,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -32008,7 +32008,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32052,7 +32052,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32096,7 +32096,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -32123,7 +32123,7 @@
     "name_en": "Overclock",
     "name_jp": "クロックアップ",
     "description_en": "Greatly increase acceleration in the start dash. (Front Runner)",
-    "description_jp": "スタート時に加速力がすごく上がる＜作戦・逃げ＞",
+    "description_jp": "スタート時に加速力がすごく上がる東京レース場の2400mのレースならものすごく上がる＜作戦・逃げ＞",
     "effect": "Greatly increase acceleration in the start dash. (Front Runner)",
     "trigger_condition": "",
     "duration": "1.2s (base, scales with course length)",
@@ -32138,7 +32138,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -32165,10 +32165,10 @@
     "name_en": "Overcome Any Strife",
     "name_jp": "困難を乗り越える者",
     "description_en": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Medium)",
-    "description_jp": "レース中盤のどこかで3番手以内だと持久力を回復し速度がわずかに上がる＜中距離＞",
+    "description_jp": "中盤突入時に持久力を回復するその後中盤のどこかで前方だと速度がわずかに上がる＜中距離＞",
     "effect": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Medium)",
     "trigger_condition": "",
-    "duration": "3.0s (base, scales with course length)",
+    "duration": "",
     "cooldown": "",
     "activation_rate": "",
     "skill_type": "evolved",
@@ -32182,7 +32182,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32226,7 +32226,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32268,7 +32268,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20066.webp",
     "i18n": {
       "ko": {
@@ -32312,7 +32312,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32354,7 +32354,7 @@
     "style": "between",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32396,7 +32396,7 @@
     "style": "lead",
     "location": "slope",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -32438,7 +32438,7 @@
     "style": "all",
     "location": "slope",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32482,7 +32482,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -32526,7 +32526,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32568,7 +32568,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -32610,7 +32610,7 @@
     "style": "lead",
     "location": "slope",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -32652,7 +32652,7 @@
     "style": "lead",
     "location": "slope",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -32696,7 +32696,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32740,7 +32740,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32784,7 +32784,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -32826,7 +32826,7 @@
     "style": "escape",
     "location": "slope",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -32870,7 +32870,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32912,7 +32912,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20066.webp",
     "i18n": {
       "ko": {
@@ -32954,7 +32954,7 @@
     "style": "escape",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -32998,7 +32998,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33042,7 +33042,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -33084,7 +33084,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -33128,7 +33128,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33170,7 +33170,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33214,7 +33214,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -33256,7 +33256,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33298,7 +33298,7 @@
     "style": "chase",
     "location": "straight",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -33340,7 +33340,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -33384,7 +33384,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33426,7 +33426,7 @@
     "style": "between",
     "location": "slope",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33471,7 +33471,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33515,7 +33515,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33557,7 +33557,7 @@
     "style": "chase",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33601,7 +33601,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -33645,7 +33645,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33689,7 +33689,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33731,7 +33731,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -33775,7 +33775,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30076.webp",
     "i18n": {
       "ko": {
@@ -33819,7 +33819,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30016.webp",
     "i18n": {
       "ko": {
@@ -33863,7 +33863,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30016.webp",
     "i18n": {
       "ko": {
@@ -33907,7 +33907,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -33949,7 +33949,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -33970,10 +33970,10 @@
     }
   },
   {
-    "id": "rising_road_rage_103901211",
+    "id": "raging_dragon_103901211",
     "gt_id": 103901211,
     "icon_id": 20016,
-    "name_en": "Rising Road Rage",
+    "name_en": "Raging Dragon",
     "name_jp": "暴れ龍",
     "description_en": "Increase velocity and slightly increase acceleration after passing from the outside on the final corner. (Late Surger)",
     "description_jp": "最終コーナーで外から追い抜くと速度が上がり加速力がわずかに上がる＜作戦・差し＞",
@@ -33991,7 +33991,7 @@
     "style": "between",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34035,7 +34035,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -34079,7 +34079,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -34123,7 +34123,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30026.webp",
     "i18n": {
       "ko": {
@@ -34167,7 +34167,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -34211,7 +34211,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -34255,7 +34255,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34297,7 +34297,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34339,7 +34339,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34383,7 +34383,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34425,7 +34425,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -34467,7 +34467,7 @@
     "style": "chase",
     "location": "slope",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -34511,7 +34511,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30016.webp",
     "i18n": {
       "ko": {
@@ -34555,7 +34555,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34599,7 +34599,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -34641,7 +34641,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34685,7 +34685,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -34729,7 +34729,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -34773,7 +34773,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34817,7 +34817,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34861,7 +34861,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -34905,7 +34905,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -34947,7 +34947,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -34991,7 +34991,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35035,7 +35035,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -35077,7 +35077,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35119,7 +35119,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -35163,7 +35163,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -35205,7 +35205,7 @@
     "style": "chase",
     "location": "straight",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35249,7 +35249,7 @@
     "style": "chase",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35293,7 +35293,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35335,7 +35335,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35377,7 +35377,7 @@
     "style": "lead",
     "location": "slope",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35422,7 +35422,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -35466,7 +35466,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -35510,7 +35510,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20056.webp",
     "i18n": {
       "ko": {
@@ -35552,7 +35552,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35594,7 +35594,7 @@
     "style": "between",
     "location": "corner",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35636,7 +35636,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35680,7 +35680,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35722,7 +35722,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10066.webp",
     "i18n": {
       "ko": {
@@ -35766,7 +35766,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35808,7 +35808,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35850,7 +35850,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35892,7 +35892,7 @@
     "style": "chase",
     "location": "straight",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -35934,7 +35934,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -35978,7 +35978,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -36022,7 +36022,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -36066,7 +36066,7 @@
     "style": "all",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -36110,7 +36110,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -36152,7 +36152,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10026.webp",
     "i18n": {
       "ko": {
@@ -36194,7 +36194,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36238,7 +36238,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -36283,7 +36283,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -36327,7 +36327,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36371,7 +36371,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36413,7 +36413,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -36457,7 +36457,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36501,7 +36501,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20096.webp",
     "i18n": {
       "ko": {
@@ -36543,7 +36543,7 @@
     "style": "between",
     "location": "corner",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36585,7 +36585,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -36629,7 +36629,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -36673,7 +36673,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36715,7 +36715,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36759,7 +36759,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36803,7 +36803,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36847,7 +36847,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36868,10 +36868,10 @@
     }
   },
   {
-    "id": "1000_output_106601111",
+    "id": "10000000_output_106601111",
     "gt_id": 106601111,
     "icon_id": 20016,
-    "name_en": "1000% Output!",
+    "name_en": "10000000% OUTPUT!",
     "name_jp": "出力1000万%！！",
     "description_en": "Greatly expend endurance to massively increase velocity in the early part of mid-race. (Front Runner)",
     "description_jp": "レース中盤始めのどこかで持久力をすごく使って速度がものすごく上がる＜作戦・逃げ＞",
@@ -36891,7 +36891,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -36933,7 +36933,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -36977,7 +36977,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -37019,7 +37019,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -37061,7 +37061,7 @@
     "style": "between",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -37105,7 +37105,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "debuff",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/30056.webp",
     "i18n": {
       "ko": {
@@ -37147,7 +37147,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -37189,7 +37189,7 @@
     "style": "all",
     "location": "straight",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37233,7 +37233,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37275,7 +37275,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -37317,7 +37317,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37359,7 +37359,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -37403,7 +37403,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -37448,7 +37448,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37492,7 +37492,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37534,7 +37534,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37578,7 +37578,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -37622,7 +37622,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -37666,7 +37666,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37710,7 +37710,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37752,7 +37752,7 @@
     "style": "escape",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20046.webp",
     "i18n": {
       "ko": {
@@ -37796,7 +37796,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "acceleration",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37840,7 +37840,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -37882,7 +37882,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/10016.webp",
     "i18n": {
       "ko": {
@@ -37926,7 +37926,7 @@
     "style": "lead",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20026.webp",
     "i18n": {
       "ko": {
@@ -37970,7 +37970,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -38012,7 +38012,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -38054,7 +38054,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "speed",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20016.webp",
     "i18n": {
       "ko": {
@@ -38395,7 +38395,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20012.webp",
     "i18n": {
       "ko": {
@@ -38437,7 +38437,7 @@
     "style": "all",
     "location": "any",
     "effect_type": "other",
-    "server": "jp",
+    "server": "global",
     "icon_url": "/img/skills/20011.webp",
     "i18n": {
       "ko": {
@@ -63432,9 +63432,9 @@
     "icon_id": 10016,
     "name_en": "Lucky Race Charm",
     "name_jp": "走る縁起物",
-    "description_en": "Your Speed and Power stats are increased by 80 in exchange races (Kawasaki, Funabashi, Morioka, and Ooi racetracks), and by 60 in other races",
+    "description_en": "Dirt・Your Speed and Power stats are increased by 80 in exchange races (Kawasaki, Funabashi, Morioka, and Ooi racetracks), and by 60 in other races",
     "description_jp": "スピードとパワーが上がる交流重賞のレースならすごく上がる＜ダート＞",
-    "effect": "Your Speed and Power stats are increased by 80 in exchange races (Kawasaki, Funabashi, Morioka, and Ooi racetracks), and by 60 in other races",
+    "effect": "Dirt・Your Speed and Power stats are increased by 80 in exchange races (Kawasaki, Funabashi, Morioka, and Ooi racetracks), and by 60 in other races",
     "trigger_condition": "",
     "duration": "",
     "cooldown": "",
@@ -80694,6 +80694,530 @@
     ],
     "distance": "mile",
     "style": "between",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20046.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "a_ribbon_to_bind_the_night_sky_111111",
+    "gt_id": 111111,
+    "icon_id": 20013,
+    "name_en": "A Ribbon to Bind the Night Sky",
+    "name_jp": "夜空結ぶribbon",
+    "description_en": "If you're not in the front during the Middle Leg and someone overtakes you, then in the second half of the race, you will get a slight speed boost; (Medium only) then, if you overtake someone during the Final Leg or later, you will get a great speed boost",
+    "description_jp": "中盤に追い抜かれて中団以降にいるとレース後半にわずかに前に出続ける中距離ならその後終盤以降に追い抜くと短い間すごく前に出る",
+    "effect": "If you're not in the front during the Middle Leg and someone overtakes you, then in the second half of the race, you will get a slight speed boost; (Medium only) then, if you overtake someone during the Final Leg or later, you will get a great speed boost",
+    "trigger_condition": "",
+    "duration": "6.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "unique",
+    "rarity": "unique",
+    "cost": null,
+    "phase": "other",
+    "phases": [],
+    "distance": "medium",
+    "style": "all",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20013.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "hear_the_angels_applause_111211",
+    "gt_id": 111211,
+    "icon_id": 20013,
+    "name_en": "Hear the Angels' Applause",
+    "name_jp": "届くは天使のオベーション",
+    "description_en": "Chaser・Turf・If you're not in the front during the second half of the race, you will get a speed boost; (Short/Mile only) then, if you're trying to overtake someone, you will use a little extra stamina to get another speed boost",
+    "description_jp": "レース後半に中団以降だと短い間前に出る、短距離かマイルレースならその後追い抜こうとすると持久力を少し使って短い間前に出る＜追込・芝＞",
+    "effect": "Chaser・Turf・If you're not in the front during the second half of the race, you will get a speed boost; (Short/Mile only) then, if you're trying to overtake someone, you will use a little extra stamina to get another speed boost",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "unique",
+    "rarity": "unique",
+    "cost": null,
+    "phase": "other",
+    "phases": [],
+    "distance": "sprint",
+    "style": "chase",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20013.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "optimal_solution_204781",
+    "gt_id": 204781,
+    "icon_id": 20012,
+    "name_en": "Optimal Solution",
+    "name_jp": "最適解",
+    "description_en": "Betweener・Long・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+    "description_jp": "レース中盤のどこかで中団以降だと速度が上がる＜差し・長距離＞",
+    "effect": "Betweener・Long・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "gold",
+    "cost": 170,
+    "phase": "middle",
+    "phases": [
+      "middle"
+    ],
+    "distance": "long",
+    "style": "between",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20012.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "clue_to_victory_204782",
+    "gt_id": 204782,
+    "icon_id": 20011,
+    "name_en": "Clue to Victory",
+    "name_jp": "勝利の糸口",
+    "description_en": "Betweener・Long・If you're not in the front at a random point during the Middle Leg, your speed will slightly increase",
+    "description_jp": "レース中盤のどこかで中団以降だと速度がわずかに上がる＜差し・長距離＞",
+    "effect": "Betweener・Long・If you're not in the front at a random point during the Middle Leg, your speed will slightly increase",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "normal",
+    "cost": 170,
+    "phase": "middle",
+    "phases": [
+      "middle"
+    ],
+    "distance": "long",
+    "style": "between",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20011.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "virtuous_cycle_204821",
+    "gt_id": 204821,
+    "icon_id": 20012,
+    "name_en": "Virtuous Cycle",
+    "name_jp": "好循環",
+    "description_en": "Leader・If you're in the first half of the pack at a random point on a random corner, you will get a speed boost",
+    "description_jp": "いずれかのコーナーのどこかで前方だと前に出る＜作戦・先行＞",
+    "effect": "Leader・If you're in the first half of the pack at a random point on a random corner, you will get a speed boost",
+    "trigger_condition": "",
+    "duration": "2.4s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "gold",
+    "cost": 180,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "lead",
+    "location": "corner",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20012.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "on_the_right_track_204822",
+    "gt_id": 204822,
+    "icon_id": 20011,
+    "name_en": "On the Right Track",
+    "name_jp": "軌道に乗って",
+    "description_en": "Leader・If you're in the first half of the pack at a random point on a random corner, you will get a slight speed boost",
+    "description_jp": "いずれかのコーナーのどこかで前方だとわずかに前に出る＜作戦・先行＞",
+    "effect": "Leader・If you're in the first half of the pack at a random point on a random corner, you will get a slight speed boost",
+    "trigger_condition": "",
+    "duration": "2.4s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "normal",
+    "cost": 180,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "lead",
+    "location": "corner",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20011.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "nine_years_of_patience_204921",
+    "gt_id": 204921,
+    "icon_id": 20012,
+    "name_en": "Nine Years of Patience",
+    "name_jp": "面壁九年",
+    "description_en": "Betweener・At a random point during the second half of the race, you will get a speed boost",
+    "description_jp": "レース後半のどこかで前に出る＜作戦・差し＞",
+    "effect": "Betweener・At a random point during the second half of the race, you will get a speed boost",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "gold",
+    "cost": 180,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "between",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20012.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "sincere_step_204922",
+    "gt_id": 204922,
+    "icon_id": 20011,
+    "name_en": "Sincere Step",
+    "name_jp": "誠実な一歩",
+    "description_en": "Betweener・At a random point during the second half of the race, you will get a slight speed boost",
+    "description_jp": "レース後半のどこかでわずかに前に出る＜作戦・差し＞",
+    "effect": "Betweener・At a random point during the second half of the race, you will get a slight speed boost",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "normal",
+    "cost": 180,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "between",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20011.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "fiery_kick_finale_204941",
+    "gt_id": 204941,
+    "icon_id": 20042,
+    "name_en": "Fiery Kick: Finale",
+    "name_jp": "閃脚気鋭・急",
+    "description_en": "Betweener・Medium・During your last spurt, your acceleration will slightly increase",
+    "description_jp": "ラストスパートの最中なら加速力がわずかに上がる＜差し・中距離＞",
+    "effect": "Betweener・Medium・During your last spurt, your acceleration will slightly increase",
+    "trigger_condition": "",
+    "duration": "1.8s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "gold",
+    "cost": 150,
+    "phase": "other",
+    "phases": [],
+    "distance": "medium",
+    "style": "between",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20042.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "fiery_kick_crescendo_204942",
+    "gt_id": 204942,
+    "icon_id": 20041,
+    "name_en": "Fiery Kick: Crescendo",
+    "name_jp": "閃脚気鋭・破",
+    "description_en": "Betweener・Medium・At a random point during the first quarter of the Final Leg, your acceleration will slightly increase",
+    "description_jp": "レース終盤始めの早めのどこかで加速力がわずかに上がる＜差し・中距離＞",
+    "effect": "Betweener・Medium・At a random point during the first quarter of the Final Leg, your acceleration will slightly increase",
+    "trigger_condition": "",
+    "duration": "1.8s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "normal",
+    "cost": 110,
+    "phase": "other",
+    "phases": [],
+    "distance": "medium",
+    "style": "between",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20041.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "fiery_kick_prelude_204943",
+    "gt_id": 204943,
+    "icon_id": 20041,
+    "name_en": "Fiery Kick: Prelude",
+    "name_jp": "閃脚気鋭・序",
+    "description_en": "Betweener・Medium・At a random point during the first half of the Final Leg, your acceleration will slightly increase",
+    "description_jp": "レース終盤始めのどこかで加速力がわずかに上がる＜差し・中距離＞",
+    "effect": "Betweener・Medium・At a random point during the first half of the Final Leg, your acceleration will slightly increase",
+    "trigger_condition": "",
+    "duration": "1.8s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "common",
+    "rarity": "normal",
+    "cost": 100,
+    "phase": "late",
+    "phases": [
+      "late"
+    ],
+    "distance": "medium",
+    "style": "between",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20041.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "defy_common_sense_102601311",
+    "gt_id": 102601311,
+    "icon_id": 20016,
+    "name_en": "Defy Common Sense",
+    "name_jp": "“常識”を超えて",
+    "description_en": "Runner・At a random point during the first half of the Middle Leg, you will use a little extra stamina to greatly increase your speed; (2400 m Tokyo races only) then, during the Final Leg, your acceleration will slightly increase",
+    "description_jp": "中盤始めのどこかで持久力をすごく使って速度がすごく上がる、東京レース場の2400mのレースならその後終盤に加速力がわずかに上がる＜作戦・逃げ＞",
+    "effect": "Runner・At a random point during the first half of the Middle Leg, you will use a little extra stamina to greatly increase your speed; (2400 m Tokyo races only) then, during the Final Leg, your acceleration will slightly increase",
+    "trigger_condition": "",
+    "duration": "2.7s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "middle",
+    "phases": [
+      "middle",
+      "late"
+    ],
+    "distance": "all",
+    "style": "escape",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20016.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "one_step_honed_a_hundred_times_111102111",
+    "gt_id": 111102111,
+    "icon_id": 20016,
+    "name_en": "One Step, Honed a Hundred Times",
+    "name_jp": "百研一踏",
+    "description_en": "Betweener・At a random point during the second half of the race, you will get a great speed boost",
+    "description_jp": "レース後半のどこかですごく前に出る＜作戦・差し＞",
+    "effect": "Betweener・At a random point during the second half of the race, you will get a great speed boost",
+    "trigger_condition": "",
+    "duration": "3.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "between",
+    "location": "any",
+    "effect_type": "speed",
+    "server": "jp",
+    "icon_url": "/img/skills/20016.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "sparkling_steps_111102211",
+    "gt_id": 111102211,
+    "icon_id": 20046,
+    "name_en": "Sparkling Steps",
+    "name_jp": "Sparkling Steps",
+    "description_en": "Betweener・Medium・During your last spurt, your acceleration will slightly increase; in Turf races, you will also get a speed boost",
+    "description_jp": "ラストスパートの最中なら加速力がわずかに上がるさらに芝のレースなら少し前に出る＜差し・中距離＞",
+    "effect": "Betweener・Medium・During your last spurt, your acceleration will slightly increase; in Turf races, you will also get a speed boost",
+    "trigger_condition": "",
+    "duration": "1.8s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "other",
+    "phases": [],
+    "distance": "medium",
+    "style": "between",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20046.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "glory_etched_at_years_end_111901121",
+    "gt_id": 111901121,
+    "icon_id": 10016,
+    "name_en": "Glory Etched at Year's End",
+    "name_jp": "暮れに刻む誉れ",
+    "description_en": "Chaser・In 2500 m Nakayama races, your Speed and Power stats are increased by 60; then, if you stayed in the second half of the pack until 1000 m remaining, then during your last spurt, your acceleration will slightly increase",
+    "description_jp": "中山の2500mならスピードとパワーが上がる、その後残り1000mまで後方をキープするとラストスパートの最中なら加速力がわずかに上がる＜作戦・追込＞",
+    "effect": "Chaser・In 2500 m Nakayama races, your Speed and Power stats are increased by 60; then, if you stayed in the second half of the pack until 1000 m remaining, then during your last spurt, your acceleration will slightly increase",
+    "trigger_condition": "",
+    "duration": "",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "other",
+    "phases": [],
+    "distance": "all",
+    "style": "chase",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/10016.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "lame_a_leclat_dore_112102111",
+    "gt_id": 112102111,
+    "icon_id": 20046,
+    "name_en": "Lame à l'éclat doré",
+    "name_jp": "エクラドレの剣閃",
+    "description_en": "Short/Mile・At a random point during the Final Leg, your acceleration will greatly increase; if your Zenkai Spurt starts before this activates, you will get a speed boost instead",
+    "description_jp": "レース終盤のどこかで加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞",
+    "effect": "Short/Mile・At a random point during the Final Leg, your acceleration will greatly increase; if your Zenkai Spurt starts before this activates, you will get a speed boost instead",
+    "trigger_condition": "",
+    "duration": "4.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "late",
+    "phases": [
+      "late"
+    ],
+    "distance": "sprint",
+    "style": "all",
+    "location": "any",
+    "effect_type": "acceleration",
+    "server": "jp",
+    "icon_url": "/img/skills/20046.webp",
+    "i18n": {
+      "ko": null,
+      "zh_tw": null,
+      "zh": null
+    }
+  },
+  {
+    "id": "sabrage_de_noel_112102211",
+    "gt_id": 112102211,
+    "icon_id": 20046,
+    "name_en": "Sabrage de Noël",
+    "name_jp": "聖なるサーベラージュ",
+    "description_en": "Short/Mile・If you're trying to overtake someone during the Final Leg or later, your acceleration will greatly increase; if your Zenkai Spurt starts before this activates, you will get a speed boost instead",
+    "description_jp": "レース終盤以降に追い抜こうとすると加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞",
+    "effect": "Short/Mile・If you're trying to overtake someone during the Final Leg or later, your acceleration will greatly increase; if your Zenkai Spurt starts before this activates, you will get a speed boost instead",
+    "trigger_condition": "",
+    "duration": "4.0s (base, scales with course length)",
+    "cooldown": "",
+    "activation_rate": "",
+    "skill_type": "evolved",
+    "rarity": "evolved",
+    "cost": null,
+    "phase": "late",
+    "phases": [
+      "late",
+      "final"
+    ],
+    "distance": "sprint",
+    "style": "all",
     "location": "any",
     "effect_type": "acceleration",
     "server": "jp",

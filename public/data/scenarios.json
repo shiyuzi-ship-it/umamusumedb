@@ -63,14 +63,14 @@
   },
   {
     "id": 5,
-    "name_en": "Grand Masters",
-    "name_en_full": null,
+    "name_en": "Grandmasters",
+    "name_en_full": "Grandmasters Legacies Immortal",
     "name_jp": "グランドマスターズ-継ぐ者達へ-",
     "name_ko": "그랜드 마스터즈 -이어가는 자들에게-",
     "name_zh_tw": "頂尖大師賽—致繼承者們—",
     "name_zh": "顶尖大师赛—致继承者们—",
     "start_jp": "2023-02-24",
-    "start_global": null,
+    "start_global": "2026-12-01",
     "linked_characters": [
       "Darley Arabian"
     ]

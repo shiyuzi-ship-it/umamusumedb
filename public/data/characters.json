@@ -6461,9 +6461,9 @@
     "birthday": "April 7",
     "cv": "Yurina Amami",
     "height_cm": 166,
-    "server": "jp",
+    "server": "global",
     "release_date_jp": "2023-02-24",
-    "release_date_global": null,
+    "release_date_global": "2026-12-01",
     "obtained": "gacha",
     "gt_url_name": "105701-mr-cb",
     "i18n": {
@@ -7381,9 +7381,9 @@
     "birthday": "April 13",
     "cv": "Miharu Hanai",
     "height_cm": 146,
-    "server": "jp",
+    "server": "global",
     "release_date_jp": "2023-02-24",
-    "release_date_global": null,
+    "release_date_global": "2026-12-01",
     "obtained": "gacha",
     "gt_url_name": "106601-twin-turbo",
     "i18n": {
@@ -11132,6 +11132,52 @@
     "image_url": "/img/characters/111101.webp"
   },
   {
+    "id": "air_messiah_111102",
+    "card_id": 111102,
+    "char_id": 1111,
+    "name_en": "Air Messiah (ソアー・ウィズ・ドリームズ)",
+    "name_jp": "エアメサイア（ソアー・ウィズ・ドリームズ）",
+    "base_name_en": "Air Messiah",
+    "title_en": null,
+    "title_jp": "ソアー・ウィズ・ドリームズ",
+    "rarity": 3,
+    "initial_stats": "{\"speed\":96,\"stamina\":78,\"power\":99,\"guts\":78,\"wisdom\":99}",
+    "initial_stats_4star": "{\"speed\":107,\"stamina\":87,\"power\":110,\"guts\":87,\"wisdom\":109}",
+    "initial_stats_5star": "{\"speed\":118,\"stamina\":95,\"power\":121,\"guts\":95,\"wisdom\":121}",
+    "max_stats": "{\"speed\":1200,\"stamina\":1200,\"power\":1200,\"guts\":1200,\"wisdom\":1200}",
+    "growth_rates": "{\"speed\":\"0%\",\"stamina\":\"8%\",\"power\":\"0%\",\"guts\":\"8%\",\"wisdom\":\"14%\"}",
+    "aptitudes": "{\"turf\":\"A\",\"dirt\":\"G\",\"sprint\":\"C\",\"mile\":\"B\",\"medium\":\"A\",\"long\":\"G\",\"escape\":\"G\",\"lead\":\"B\",\"between\":\"A\",\"chase\":\"E\"}",
+    "unique_skill": "{\"name_en\":\"A Ribbon to Bind the Night Sky\",\"name_jp\":\"夜空結ぶribbon\",\"effect\":\"If you're not in the front during the Middle Leg and someone overtakes you, then in the second half of the race, you will get a slight speed boost; (Medium only) then, if you overtake someone during the Final Leg or later, you will get a great speed boost\"}",
+    "awakening_skills": "[\"All I've Got\",\"Nine Years of Patience\",\"Fighting Spirit\",\"Fiery Kick: Finale\"]",
+    "innate_skills": "[\"Sincere Step\",\"Fiery Kick: Prelude\",\"Mental Strength\"]",
+    "birthday": "February 4",
+    "cv": "Yuuna Nemoto",
+    "height_cm": 162,
+    "server": "jp",
+    "release_date_jp": "2026-11-30",
+    "release_date_global": null,
+    "obtained": "gacha",
+    "gt_url_name": "111102-air-messiah",
+    "i18n": {
+      "ko": {
+        "name": "에어 메사이어",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "空中彌賽亞",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "空中弥赛亚",
+        "title": null,
+        "desc": null
+      }
+    },
+    "image_url": "/img/characters/111102.webp"
+  },
+  {
     "id": "daring_heart_111201",
     "card_id": 111201,
     "char_id": 1112,
@@ -11730,6 +11776,52 @@
     "image_url": "/img/characters/112101.webp"
   },
   {
+    "id": "durandal_112102",
+    "card_id": 112102,
+    "char_id": 1121,
+    "name_en": "Durandal (Décoration sacrée)",
+    "name_jp": "デュランダル（Décoration sacrée）",
+    "base_name_en": "Durandal",
+    "title_en": null,
+    "title_jp": "Décoration sacrée",
+    "rarity": 3,
+    "initial_stats": "{\"speed\":94,\"stamina\":76,\"power\":102,\"guts\":97,\"wisdom\":81}",
+    "initial_stats_4star": "{\"speed\":105,\"stamina\":85,\"power\":113,\"guts\":107,\"wisdom\":90}",
+    "initial_stats_5star": "{\"speed\":115,\"stamina\":93,\"power\":124,\"guts\":118,\"wisdom\":100}",
+    "max_stats": "{\"speed\":1200,\"stamina\":1200,\"power\":1200,\"guts\":1200,\"wisdom\":1200}",
+    "growth_rates": "{\"speed\":\"10%\",\"stamina\":\"0%\",\"power\":\"10%\",\"guts\":\"10%\",\"wisdom\":\"0%\"}",
+    "aptitudes": "{\"turf\":\"A\",\"dirt\":\"G\",\"sprint\":\"A\",\"mile\":\"A\",\"medium\":\"F\",\"long\":\"G\",\"escape\":\"G\",\"lead\":\"G\",\"between\":\"C\",\"chase\":\"A\"}",
+    "unique_skill": "{\"name_en\":\"Hear the Angels' Applause\",\"name_jp\":\"届くは天使のオベーション\",\"effect\":\"Chaser・Turf・If you're not in the front during the second half of the race, you will get a speed boost; (Short/Mile only) then, if you're trying to overtake someone, you will use a little extra stamina to get another speed boost\"}",
+    "awakening_skills": "[\"Sufficient Thrust\",\"Turbo Sprint\",\"Beyond the Ordinary\",\"Lightning Surge\"]",
+    "innate_skills": "[\"Sprinting Gear\",\"Electrifying Run\",\"Leap Forward\"]",
+    "birthday": "May 25",
+    "cv": "Kana Nogi",
+    "height_cm": 162,
+    "server": "jp",
+    "release_date_jp": "2026-11-30",
+    "release_date_global": null,
+    "obtained": "gacha",
+    "gt_url_name": "112102-durandal",
+    "i18n": {
+      "ko": {
+        "name": "뒤랑달",
+        "title": null,
+        "desc": null
+      },
+      "zh_tw": {
+        "name": "杜蘭達爾",
+        "title": null,
+        "desc": null
+      },
+      "zh": {
+        "name": "杜兰达尔",
+        "title": null,
+        "desc": null
+      }
+    },
+    "image_url": "/img/characters/112102.webp"
+  },
+  {
     "id": "bubble_gum_fellow_112401",
     "card_id": 112401,
     "char_id": 1124,
@@ -12315,12 +12407,12 @@
         "desc": null
       },
       "zh_tw": {
-        "name": "紅色夢想",
+        "name": "赤紅渴望",
         "title": null,
         "desc": null
       },
       "zh": {
-        "name": "红色梦想",
+        "name": "赤红渴望",
         "title": null,
         "desc": null
       }
@@ -12360,16 +12452,8 @@
         "title": "Miracle Author",
         "desc": null
       },
-      "zh_tw": {
-        "name": "神業",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "神业",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/113701.webp"
   },
@@ -12406,16 +12490,8 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": {
-        "name": "神威啟示",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "神威启示",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/114101.webp"
   },
@@ -12452,16 +12528,8 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": {
-        "name": "比薩勝駒",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "比萨胜驹",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/114301.webp"
   },
@@ -12498,16 +12566,8 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": {
-        "name": "玫瑰帝國",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "玫瑰帝国",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/114401.webp"
   },
@@ -12544,16 +12604,8 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": {
-        "name": "統治地位",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "统治地位",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/114501.webp"
   },
@@ -12590,16 +12642,8 @@
         "title": null,
         "desc": null
       },
-      "zh_tw": {
-        "name": "蝴蝶蘭",
-        "title": null,
-        "desc": null
-      },
-      "zh": {
-        "name": "蝴蝶兰",
-        "title": null,
-        "desc": null
-      }
+      "zh_tw": null,
+      "zh": null
     },
     "image_url": "/img/characters/114901.webp"
   }
