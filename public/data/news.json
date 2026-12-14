@@ -1,7 +1,19 @@
 {
-  "fetchedAt": "2026-12-07T02:06:07.346Z",
+  "fetchedAt": "2026-12-14T01:57:46.314Z",
   "source": "https://umamusume.gg/feed/",
   "items": [
+    {
+      "title": "New Spotlight Pretty Derby and Spotlight Support Card Scouts coming soon!",
+      "link": "https://umamusume.gg/new-spotlight-pretty-derby-and-spotlight-support-card-scouts-coming-soon-34/",
+      "date": "2026-12-13",
+      "category": "Info"
+    },
+    {
+      "title": "Data Update",
+      "link": "https://umamusume.gg/data-update-2/",
+      "date": "2026-12-10",
+      "category": "Info"
+    },
     {
       "title": "Regarding Player Misconduct",
       "link": "https://umamusume.gg/regarding-player-misconduct-2/",
@@ -47,18 +59,6 @@
     {
       "title": "2nd Anniversary Celebration Part 2 now available!",
       "link": "https://umamusume.gg/2nd-anniversary-celebration-part-2-now-available/",
-      "date": "2026-12-01",
-      "category": "Info"
-    },
-    {
-      "title": "StarHorse4 Transfer Requests now available!",
-      "link": "https://umamusume.gg/starhorse4-transfer-requests-now-available/",
-      "date": "2026-12-01",
-      "category": "Info"
-    },
-    {
-      "title": "The new Career Scenario Grandmasters: Legacies Immortal is here!",
-      "link": "https://umamusume.gg/the-new-career-scenario-grandmasters-legacies-immortal-is-here/",
       "date": "2026-12-01",
       "category": "Info"
     }
