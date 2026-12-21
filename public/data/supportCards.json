@@ -5687,7 +5687,7 @@
     "i18n": {
       "ko": {
         "name": "호시나 키요코",
-        "title": "ゆこま旅館女将",
+        "title": "유코마 여관 여주인",
         "desc": null
       },
       "zh_tw": null,
@@ -5721,7 +5721,7 @@
     "i18n": {
       "ko": {
         "name": "페노메노",
-        "title": "トレセン学園",
+        "title": "트레센 학원",
         "desc": null
       },
       "zh_tw": {
@@ -5763,7 +5763,7 @@
     "i18n": {
       "ko": {
         "name": "포에버 영",
-        "title": "トレセン学園",
+        "title": "트레센 학원",
         "desc": null
       },
       "zh_tw": null,
@@ -5797,7 +5797,7 @@
     "i18n": {
       "ko": {
         "name": "카지노 드라이브",
-        "title": "『DREAMS』責任者",
+        "title": "『DREAMS』 책임자",
         "desc": null
       },
       "zh_tw": null,
@@ -5831,7 +5831,7 @@
     "i18n": {
       "ko": {
         "name": "레드 디자이어",
-        "title": "トレセン学園",
+        "title": "트레센 학원",
         "desc": null
       },
       "zh_tw": {
@@ -5873,7 +5873,7 @@
     "i18n": {
       "ko": {
         "name": "빅투아르 피사",
-        "title": "トレセン学園",
+        "title": "트레센 학원",
         "desc": null
       },
       "zh_tw": null,
@@ -5907,7 +5907,7 @@
     "i18n": {
       "ko": {
         "name": "마르슈 로렌",
-        "title": "トレセン学園",
+        "title": "트레센 학원",
         "desc": null
       },
       "zh_tw": {
@@ -9941,7 +9941,7 @@
     "i18n": {
       "ko": {
         "name": "사쿠라 치토세 오",
-        "title": "静寂を煎じ",
+        "title": "정적을 달여서",
         "desc": null
       },
       "zh_tw": null,
@@ -9975,7 +9975,7 @@
     "i18n": {
       "ko": {
         "name": "홋코 타루마에",
-        "title": "続け故郷へ、けっぱり道！",
+        "title": "고향으로 이어져라, 노력의 길!",
         "desc": null
       },
       "zh_tw": {
@@ -10017,7 +10017,7 @@
     "i18n": {
       "ko": {
         "name": "메지로 도베르",
-        "title": "ぬくもりフォー・ユー",
+        "title": "따스함 For・you",
         "desc": null
       },
       "zh_tw": {
@@ -10059,7 +10059,7 @@
     "i18n": {
       "ko": {
         "name": "사토노 다이아몬드",
-        "title": "私たちのアイディアノート",
+        "title": "우리의 아이디어 노트",
         "desc": null
       },
       "zh_tw": {
@@ -10185,7 +10185,7 @@
     "i18n": {
       "ko": {
         "name": "슈퍼 크릭",
-        "title": "温もりの一皿、召し上がれ♪",
+        "title": "따스한 한 그릇, 맛있게 드세요♪",
         "desc": null
       },
       "zh_tw": {
@@ -17312,8 +17312,8 @@
     "rarity": "SSR",
     "max_level": 50,
     "effects": "{\"friendship_bonus\":{\"lv1\":10,\"lv25\":15,\"lv30\":15,\"lv35\":16,\"lv40\":18,\"lv45\":20,\"lv50\":20},\"training_bonus\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":5,\"lv40\":10,\"lv45\":10,\"lv50\":10},\"initial_bond\":{\"lv1\":0,\"lv25\":20,\"lv30\":20,\"lv35\":21,\"lv40\":23,\"lv45\":25,\"lv50\":25},\"specialty_priority\":{\"lv1\":0,\"lv25\":35,\"lv30\":35,\"lv35\":40,\"lv40\":45,\"lv45\":50,\"lv50\":50},\"guts_bonus\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":0,\"lv40\":0,\"lv45\":1,\"lv50\":2},\"race_bonus\":{\"lv1\":0,\"lv25\":1,\"lv30\":1,\"lv35\":2,\"lv40\":3,\"lv45\":5,\"lv50\":5},\"fan_bonus\":{\"lv1\":0,\"lv25\":5,\"lv30\":5,\"lv35\":6,\"lv40\":8,\"lv45\":10,\"lv50\":10},\"hint_levels\":{\"lv1\":1,\"lv25\":1,\"lv30\":2,\"lv35\":2,\"lv40\":2,\"lv45\":2,\"lv50\":3},\"hint_frequency\":{\"lv1\":5,\"lv25\":33,\"lv30\":40,\"lv35\":42,\"lv40\":45,\"lv45\":47,\"lv50\":50},\"initial_power\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":26,\"lv40\":27,\"lv45\":28,\"lv50\":30}}",
-    "skills": "[\"Vying for the Throne\",\"Unyielding Tenacity\",\"Homestretch Haste\",\"Outer Swell\",\"Sprinting Gear\",\"Sprint Straightaways ○\",\"Meticulous Measures\",\"Fearless\",\"Pressure\",\"Single-Minded Advance\"]",
-    "hint_skills": "[\"Outer Swell\",\"Sprinting Gear\",\"Sprint Straightaways ○\",\"Meticulous Measures\",\"Fearless\",\"Pressure\",\"Single-Minded Advance\"]",
+    "skills": "[\"Vying for the Throne\",\"Unyielding Tenacity\",\"Homestretch Haste\",\"Outer Swell\",\"Sprinting Gear\",\"Sprint Straightaways ○\",\"Meticulous Measures\",\"Fearless\",\"Creeping Pressure\",\"Single-Minded Advance\"]",
+    "hint_skills": "[\"Outer Swell\",\"Sprinting Gear\",\"Sprint Straightaways ○\",\"Meticulous Measures\",\"Fearless\",\"Creeping Pressure\",\"Single-Minded Advance\"]",
     "event_skills": "[\"Vying for the Throne\",\"Unyielding Tenacity\",\"Homestretch Haste\"]",
     "events": "[]",
     "server": "jp",
@@ -19622,8 +19622,8 @@
     "rarity": "SSR",
     "max_level": 50,
     "effects": "{\"friendship_bonus\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":26,\"lv40\":27,\"lv45\":28,\"lv50\":30},\"initial_bond\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":26,\"lv40\":27,\"lv45\":28,\"lv50\":30},\"specialty_priority\":{\"lv1\":0,\"lv25\":35,\"lv30\":35,\"lv35\":40,\"lv40\":45,\"lv45\":50,\"lv50\":50},\"speed_bonus\":{\"lv1\":0,\"lv25\":1,\"lv30\":1,\"lv35\":1,\"lv40\":1,\"lv45\":1,\"lv50\":1},\"guts_bonus\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":1,\"lv40\":1,\"lv45\":1,\"lv50\":1},\"race_bonus\":{\"lv1\":0,\"lv25\":1,\"lv30\":1,\"lv35\":2,\"lv40\":3,\"lv45\":5,\"lv50\":5},\"fan_bonus\":{\"lv1\":0,\"lv25\":5,\"lv30\":5,\"lv35\":6,\"lv40\":8,\"lv45\":10,\"lv50\":10},\"hint_levels\":{\"lv1\":0,\"lv25\":1,\"lv30\":1,\"lv35\":1,\"lv40\":1,\"lv45\":1,\"lv50\":1},\"hint_frequency\":{\"lv1\":0,\"lv25\":20,\"lv30\":20,\"lv35\":20,\"lv40\":20,\"lv45\":20,\"lv50\":20},\"initial_guts\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":0,\"lv40\":0,\"lv45\":15,\"lv50\":30}}",
-    "skills": "[\"Sharp Arc\",\"1,500,000 CC\",\"A Small Breather\",\"Lucky Seven\",\"Triple 7s\",\"Pressure\",\"First Step\"]",
-    "hint_skills": "[\"1,500,000 CC\",\"A Small Breather\",\"Lucky Seven\",\"Triple 7s\",\"Pressure\",\"First Step\"]",
+    "skills": "[\"Sharp Arc\",\"1,500,000 CC\",\"A Small Breather\",\"Lucky Seven\",\"Triple 7s\",\"Creeping Pressure\",\"First Step\"]",
+    "hint_skills": "[\"1,500,000 CC\",\"A Small Breather\",\"Lucky Seven\",\"Triple 7s\",\"Creeping Pressure\",\"First Step\"]",
     "event_skills": "[\"Sharp Arc\"]",
     "events": "[]",
     "server": "jp",
@@ -19748,8 +19748,8 @@
     "rarity": "SSR",
     "max_level": 50,
     "effects": "{\"friendship_bonus\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":27,\"lv40\":30,\"lv45\":32,\"lv50\":35},\"training_bonus\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":0,\"lv40\":0,\"lv45\":10,\"lv50\":20},\"initial_bond\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":26,\"lv40\":27,\"lv45\":28,\"lv50\":30},\"specialty_priority\":{\"lv1\":5,\"lv25\":42,\"lv30\":50,\"lv35\":57,\"lv40\":65,\"lv45\":72,\"lv50\":80},\"stamina_bonus\":{\"lv1\":0,\"lv25\":1,\"lv30\":1,\"lv35\":1,\"lv40\":1,\"lv45\":1,\"lv50\":1},\"skill_point_bonus\":{\"lv1\":0,\"lv25\":0,\"lv30\":0,\"lv35\":1,\"lv40\":1,\"lv45\":1,\"lv50\":1},\"race_bonus\":{\"lv1\":1,\"lv25\":5,\"lv30\":5,\"lv35\":6,\"lv40\":7,\"lv45\":8,\"lv50\":10},\"fan_bonus\":{\"lv1\":0,\"lv25\":10,\"lv30\":10,\"lv35\":11,\"lv40\":12,\"lv45\":13,\"lv50\":15},\"hint_levels\":{\"lv1\":1,\"lv25\":1,\"lv30\":2,\"lv35\":2,\"lv40\":2,\"lv45\":2,\"lv50\":3},\"hint_frequency\":{\"lv1\":5,\"lv25\":33,\"lv30\":40,\"lv35\":42,\"lv40\":45,\"lv45\":47,\"lv50\":50},\"initial_stamina\":{\"lv1\":10,\"lv25\":22,\"lv30\":25,\"lv35\":26,\"lv40\":27,\"lv45\":28,\"lv50\":30}}",
-    "skills": "[\"Scramble\",\"First Step\",\"Claw Forward\",\"A Journey in a Step\",\"Cloudy Days ○\",\"Position Pilfer\",\"Late Surger Corners ○\",\"Slipstream\",\"Pedal to the Metal\",\"Pressure\",\"Hurry Up!\",\"Unrestrained Passion\",\"Start the Charge\"]",
-    "hint_skills": "[\"Position Pilfer\",\"Late Surger Corners ○\",\"Slipstream\",\"Pedal to the Metal\",\"Pressure\",\"Hurry Up!\",\"Unrestrained Passion\",\"Start the Charge\"]",
+    "skills": "[\"Scramble\",\"First Step\",\"Claw Forward\",\"A Journey in a Step\",\"Cloudy Days ○\",\"Position Pilfer\",\"Late Surger Corners ○\",\"Slipstream\",\"Pedal to the Metal\",\"Creeping Pressure\",\"Hurry Up!\",\"Unrestrained Passion\",\"Start the Charge\"]",
+    "hint_skills": "[\"Position Pilfer\",\"Late Surger Corners ○\",\"Slipstream\",\"Pedal to the Metal\",\"Creeping Pressure\",\"Hurry Up!\",\"Unrestrained Passion\",\"Start the Charge\"]",
     "event_skills": "[\"Scramble\",\"First Step\",\"Claw Forward\",\"A Journey in a Step\",\"Cloudy Days ○\"]",
     "events": "[]",
     "server": "jp",
@@ -21021,7 +21021,7 @@
     "i18n": {
       "ko": {
         "name": "메지로 라이언",
-        "title": "눈동자에 투지를 가슴에 승리의 갈망을",
+        "title": "투지 어린 눈빛과 승리의 갈망",
         "desc": null
       },
       "zh_tw": {
@@ -21567,7 +21567,7 @@
     "i18n": {
       "ko": {
         "name": "후지 키세키",
-        "title": "壇上より魔法を込めて",
+        "title": "무대 위에서 마법을 담아",
         "desc": null
       },
       "zh_tw": {
@@ -21693,7 +21693,7 @@
     "i18n": {
       "ko": {
         "name": "카렌 부케도르",
-        "title": "決意のフローラ",
+        "title": "결의의 플로라",
         "desc": null
       },
       "zh_tw": {
@@ -21735,7 +21735,7 @@
     "i18n": {
       "ko": {
         "name": "토카이 테이오",
-        "title": "天才的ユートピア",
+        "title": "천재적 유토피아",
         "desc": null
       },
       "zh_tw": {
@@ -21777,7 +21777,7 @@
     "i18n": {
       "ko": {
         "name": "호시나 키요코",
-        "title": "ゆるり、ゆこま旅館",
+        "title": "유유자적, 유코마 여관",
         "desc": null
       },
       "zh_tw": null,
@@ -21811,7 +21811,7 @@
     "i18n": {
       "ko": {
         "name": "미호노 부르봉",
-        "title": "無機の闘志",
+        "title": "무기물의 투지",
         "desc": null
       },
       "zh_tw": {
@@ -21853,7 +21853,7 @@
     "i18n": {
       "ko": {
         "name": "골드 쉽",
-        "title": "激録！爆走トナカイ事件",
+        "title": "충격 실화! 폭주 순록 사건",
         "desc": null
       },
       "zh_tw": {
@@ -21895,7 +21895,7 @@
     "i18n": {
       "ko": {
         "name": "페노메노",
-        "title": "ぬくもりのノエル",
+        "title": "따스한 노엘",
         "desc": null
       },
       "zh_tw": {
@@ -21937,7 +21937,7 @@
     "i18n": {
       "ko": {
         "name": "오르페브르",
-        "title": "黄金の夢に溺れよ",
+        "title": "황금빛 꿈에 빠질지어다",
         "desc": null
       },
       "zh_tw": {
@@ -21979,7 +21979,7 @@
     "i18n": {
       "ko": {
         "name": "이나리 원",
-        "title": "故郷に錦を飾るんでい！",
+        "title": "금의환향할 거란 말씀!",
         "desc": null
       },
       "zh_tw": {
@@ -22021,7 +22021,7 @@
     "i18n": {
       "ko": {
         "name": "에어 그루브",
-        "title": "心覚えし、京の華",
+        "title": "기억하리, 교토의 꽃",
         "desc": null
       },
       "zh_tw": {
@@ -22063,7 +22063,7 @@
     "i18n": {
       "ko": {
         "name": "파인 모션",
-        "title": "ゆかし、きらめきの旅路",
+        "title": "궁금하도다, 반짝이는 여행길",
         "desc": null
       },
       "zh_tw": {
@@ -22105,7 +22105,7 @@
     "i18n": {
       "ko": {
         "name": "버블검 펠로",
-        "title": "琴線弾きて、風光る",
+        "title": "울리는 심금, 빛나는 바람",
         "desc": null
       },
       "zh_tw": {
@@ -22147,7 +22147,7 @@
     "i18n": {
       "ko": {
         "name": "킹 헤일로",
-        "title": "私のためのショッピング",
+        "title": "나를 위한 쇼핑",
         "desc": null
       },
       "zh_tw": {
@@ -22189,7 +22189,7 @@
     "i18n": {
       "ko": {
         "name": "마치카네 후쿠키타루",
-        "title": "吉兆招福チョコ来たる",
+        "title": "만복운집 초코가 온다",
         "desc": null
       },
       "zh_tw": {
@@ -22231,7 +22231,7 @@
     "i18n": {
       "ko": {
         "name": "네오 유니버스",
-        "title": "星跨ぐメッセージ",
+        "title": "별빛을 건너온 메시지",
         "desc": null
       },
       "zh_tw": {
@@ -22273,7 +22273,7 @@
     "i18n": {
       "ko": {
         "name": "사일런스 스즈카",
-        "title": "ギュッとしてマイフレンド",
+        "title": "꼭 안아 줘, 마이 프렌드",
         "desc": null
       },
       "zh_tw": {
@@ -22417,7 +22417,7 @@
     "i18n": {
       "ko": {
         "name": "마르슈 로렌",
-        "title": "響け、二人の凱歌",
+        "title": "울려 퍼져라, 우리 둘의 개선가",
         "desc": null
       },
       "zh_tw": {

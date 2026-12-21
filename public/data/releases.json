@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-14T01:58:19.748Z",
+  "generatedAt": "2026-12-21T02:00:12.906Z",
   "source": "GameTora data files (gametora.com)",
   "releases": [
+    {
+      "date": "2026-12-20",
+      "server": "global",
+      "kind": "character",
+      "id": "symboli_kris_s_onyx_soldier",
+      "name_en": "Symboli Kris S (Onyx Soldier)",
+      "name_jp": "シンボリクリスエス（Onyx Soldier）",
+      "rarity": 3
+    },
+    {
+      "date": "2026-12-14",
+      "server": "global",
+      "kind": "character",
+      "id": "daiichi_ruby_opulent_gem",
+      "name_en": "Daiichi Ruby (Opulent Gem)",
+      "name_jp": "ダイイチルビー（華麗なる紅玉）",
+      "rarity": 3
+    },
     {
       "date": "2026-12-01",
       "server": "global",

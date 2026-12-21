@@ -765,7 +765,7 @@
     "i18n": {
       "ko": {
         "name": "오구리 캡",
-        "title": "シンデレラグレイ",
+        "title": "신데렐라 그레이",
         "desc": null
       },
       "zh_tw": {
@@ -3341,7 +3341,7 @@
     "i18n": {
       "ko": {
         "name": "히시 아케보노",
-        "title": "マジックナイトガーランド",
+        "title": "매직 나이트 갈런드",
         "desc": null
       },
       "zh_tw": {
@@ -5779,7 +5779,7 @@
     "i18n": {
       "ko": {
         "name": "나카야마 페스타",
-        "title": "祝祭遊戯",
+        "title": "축제유희",
         "desc": null
       },
       "zh_tw": {
@@ -6331,7 +6331,7 @@
     "i18n": {
       "ko": {
         "name": "마블러스 선데이",
-        "title": "トリック☆リボネッタ",
+        "title": "트릭☆리보네타",
         "desc": null
       },
       "zh_tw": {
@@ -7159,7 +7159,7 @@
     "i18n": {
       "ko": {
         "name": "이쿠노 딕터스",
-        "title": "逍遥、整然たる路を",
+        "title": "정연한 길을 거닐며",
         "desc": null
       },
       "zh_tw": {
@@ -8723,7 +8723,7 @@
     "i18n": {
       "ko": {
         "name": "트랜센드",
-        "title": "宵闇ネオカグラ",
+        "title": "어스름의 네오 카구라",
         "desc": null
       },
       "zh_tw": {
@@ -8899,9 +8899,9 @@
     "birthday": "January 21",
     "cv": "Meiku Harukawa",
     "height_cm": 170,
-    "server": "jp",
+    "server": "global",
     "release_date_jp": "2023-03-20",
-    "release_date_global": null,
+    "release_date_global": "2026-12-20",
     "obtained": "gacha",
     "gt_url_name": "108301-symboli-kris-s",
     "i18n": {
@@ -9079,13 +9079,13 @@
     "aptitudes": "{\"turf\":\"A\",\"dirt\":\"G\",\"sprint\":\"A\",\"mile\":\"A\",\"medium\":\"C\",\"long\":\"G\",\"escape\":\"E\",\"lead\":\"B\",\"between\":\"A\",\"chase\":\"A\"}",
     "unique_skill": "{\"name_en\":\"Ever Supreme\",\"name_jp\":\"至上であれ\",\"effect\":\"If the skill user ran calmly, moderately surge ahead and very slightly intimidate the first 4 runners when positioned toward the back at the start of late-race.\"}",
     "awakening_skills": "[\"Late Surger Corners ○\",\"Vying for the Throne\",\"Hesitant Front Runners\",\"Lightning Surge\"]",
-    "innate_skills": "[\"Pressure\",\"Go with the Flow\",\"Leap Forward\"]",
+    "innate_skills": "[\"Creeping Pressure\",\"Go with the Flow\",\"Leap Forward\"]",
     "birthday": "April 15",
     "cv": "Karin Isobe",
     "height_cm": 141,
-    "server": "jp",
+    "server": "global",
     "release_date_jp": "2023-03-10",
-    "release_date_global": null,
+    "release_date_global": "2026-12-14",
     "obtained": "gacha",
     "gt_url_name": "108501-daiichi-ruby",
     "i18n": {
@@ -9689,7 +9689,7 @@
     "i18n": {
       "ko": {
         "name": "단츠 플레임",
-        "title": "まんなか◎スポットライト",
+        "title": "한가운데◎스포트라이트",
         "desc": null
       },
       "zh_tw": {
@@ -9919,7 +9919,7 @@
     "i18n": {
       "ko": {
         "name": "빌리브",
-        "title": "精粋",
+        "title": "정수",
         "desc": null
       },
       "zh_tw": {
@@ -10287,7 +10287,7 @@
     "i18n": {
       "ko": {
         "name": "원더 어큐트",
-        "title": "柔灯・湯の香の装い",
+        "title": "은은한 등불・온천 향기를 두르고",
         "desc": null
       },
       "zh_tw": {
@@ -10321,7 +10321,7 @@
     "aptitudes": "{\"turf\":\"A\",\"dirt\":\"G\",\"sprint\":\"G\",\"mile\":\"F\",\"medium\":\"A\",\"long\":\"A\",\"escape\":\"G\",\"lead\":\"B\",\"between\":\"A\",\"chase\":\"E\"}",
     "unique_skill": "{\"name_en\":\"Vivace Volare\",\"name_jp\":\"ヴィヴァーチェ・ヴォラーレ\",\"effect\":\"If another girl has been right behind you or in front of you for at least 3 seconds during the first half of the race, your stamina will slightly recover; then, around halfway through the race, if you're on a straight, your speed will greatly increase\"}",
     "awakening_skills": "[\"Slipstream\",\"Breath of Fresh Air\",\"Uma Stan\",\"Vying for the Throne\"]",
-    "innate_skills": "[\"Straightaway Recovery\",\"Playtime's Over!\",\"Pressure\"]",
+    "innate_skills": "[\"Straightaway Recovery\",\"Playtime's Over!\",\"Creeping Pressure\"]",
     "birthday": "April 12",
     "cv": "MAKIKO",
     "height_cm": 161,
@@ -10379,7 +10379,7 @@
     "i18n": {
       "ko": {
         "name": "사운즈 오브 어스",
-        "title": "ソナタ・アッラ・メンタ",
+        "title": "Sonata alla menta",
         "desc": null
       },
       "zh_tw": {
@@ -11667,7 +11667,7 @@
     "i18n": {
       "ko": {
         "name": "드림 저니",
-        "title": "雪白の夢路",
+        "title": "설백의 꿈길",
         "desc": null
       },
       "zh_tw": {
@@ -11897,7 +11897,7 @@
     "i18n": {
       "ko": {
         "name": "버블검 펠로",
-        "title": "暁光",
+        "title": "새벽빛",
         "desc": null
       },
       "zh_tw": {

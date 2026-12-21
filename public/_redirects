@@ -474,6 +474,13 @@
 /ko/characters/loves_only_you_2025/ /ko/characters/loves_only_you_113201/ 301
 /ko/characters/daring_tact_2025/ /ko/characters/daring_tact_107501/ 301
 
+# Skill renamed by GameTora (2026-12): Pressure -> Creeping Pressure (id 202542)
+/skills/pressure_202542/ /skills/creeping_pressure_202542/ 301
+/ja/skills/pressure_202542/ /ja/skills/creeping_pressure_202542/ 301
+/zh/skills/pressure_202542/ /zh/skills/creeping_pressure_202542/ 301
+/zh-tw/skills/pressure_202542/ /zh-tw/skills/creeping_pressure_202542/ 301
+/ko/skills/pressure_202542/ /ko/skills/creeping_pressure_202542/ 301
+
 # Dynamic (wildcard) rules last: Pages only honours rules listed after dynamic ones up to a small cap
 /zh-cn/* /zh/:splat 301
 /zh-hans/* /zh/:splat 301
